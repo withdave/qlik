@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "fetch": "^1.1.0",
-    "jsonwebtoken": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
     "uid-safe": "^2.1.5"
   }
 }
